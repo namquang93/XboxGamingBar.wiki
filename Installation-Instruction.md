@@ -1,0 +1,1 @@
+As of now, you'll need to install a custom certificate and side-load the msix bundle to install the app.
