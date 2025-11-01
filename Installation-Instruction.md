@@ -7,5 +7,5 @@
 5. In the next window, select **`Place all certificates in the following store`**, and click Browse.
 6. In the pop-up, select **`Trusted Root Certification Authorities`** and click OK.
    <img alt="install_certificate_3" src="https://github.com/user-attachments/assets/ab032e36-9f16-4b59-b348-952f319d7cd8" />
-7. Finally, install the app by double-clicking on the MSIX file and clicking Install.
+7. Finally, install the app by double-clicking on the **`.msixbundle`** file and clicking Install.
    <img alt="install_1" src="https://github.com/user-attachments/assets/b027e486-2c93-4249-9b39-0b65140cee6f" />
