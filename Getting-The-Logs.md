@@ -12,6 +12,6 @@ First, open your %USERPROFILE% folder, it's usually in `C:\Users\*your_windows_u
 
 <img alt="image" src="https://github.com/user-attachments/assets/94d44dc3-4673-47bd-938f-35adfe909870" />
 
-Now navigate to `Packages`, and then `PlayandBuild.10365195AA1EC_yrn53915cype8` folder, there will be 2 folders `LocalCache` and `LocalState` that contain log files. Please send the files along with the bugs reports.
+Now navigate to `Packages`, and then `PlayandBuild.10365195AA1EC_yrn53915cype8` folder, there will be 2 folders `LocalCache` and `LocalState` that contain log files. Please send these files along with the bugs reports.
 
 <img alt="image" src="https://github.com/user-attachments/assets/e94d9490-9891-4a8b-bfd1-9a88b6a5f982" />
