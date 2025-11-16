@@ -4,6 +4,8 @@ Please send the log files in `C:\Users\*your_windows_user_name*\AppData\Local\Pa
 
 <img alt="image" src="https://github.com/user-attachments/assets/03a616b1-3b2a-49f1-8bdb-159ef3b7a3f3" />
 
+### Log Location
+
 To help fixing bugs, please send me the log of the app. There are 2 log files to grab, one is the "front-end" widget log, and the other is the "back-end" helper log.
 
 First, open your %USERPROFILE% folder, it's usually in `C:\Users\*your_windows_user_name*\AppData\Local`. The `AppData` folder is hidden by default so you'll need to enable `Show hidden files and folders` option in your Windows Explorer settings. Another way is to press Windows + R, and paste `%LOCALAPPDATA%` into the text box and press OK.
