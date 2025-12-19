@@ -4,9 +4,9 @@ Please send the log files in `C:\Users\*your_windows_user_name*\AppData\Local\Pa
 
 <img alt="image" src="https://github.com/user-attachments/assets/03a616b1-3b2a-49f1-8bdb-159ef3b7a3f3" />
 
-Also, if possible, please take a look at the Windows Event Viewer to see if there is any exception thrown by the application and send as well.
+Also, please review the Windows Event Viewer to see if any exceptions are thrown by the application and send those as well.
 
-<img width="2532" height="1490" alt="image" src="https://github.com/user-attachments/assets/b94db070-763f-4342-bcd4-2f0a24cbed9b" />
+<img alt="image" src="https://github.com/user-attachments/assets/b94db070-763f-4342-bcd4-2f0a24cbed9b" />
 
 
 ### Log Location
